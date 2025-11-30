@@ -1,1 +1,0 @@
-<a href="https://levanter-plugins.vercel.app/env"><img src="https://img.shields.io/badge/environment_variables-brightgreen?style=for-the-badge&logo=appveyor%22"/></a>
